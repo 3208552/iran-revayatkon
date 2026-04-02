@@ -40,6 +40,56 @@ Iran Revayat Kon is a bilingual Persian-first storytelling platform for collecti
 - `deploy`
   Production deployment scripts, server setup helpers, nginx config, route helpers
 
+## Installer Wizard | نصب مرحله ای
+
+For the easiest setup on Windows, use the interactive installer:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+Or through npm:
+
+```bash
+npm run setup:wizard
+```
+
+The installer asks for:
+
+- public site URL or domain
+- Bale bot token
+- admin login and password
+- database password and JWT secret
+- optional Linux server host, SSH username, and SSH password for deployment
+
+It creates:
+
+- `apps/api/.env`
+- `apps/dashboard/.env`
+
+And in deploy mode it will call `deploy/local-deploy.ps1` automatically to publish the project to your server.
+
+براي نصب راحت تر در ويندوز از ويزارد اينستالر استفاده کنيد:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+اين ويزارد اطلاعات زير را از کاربر مي گيرد:
+
+- آدرس يا دامنه سايت
+- توکن بازوي بله
+- نام کاربري و رمز ادمين
+- رمز ديتابيس و JWT
+- در صورت نياز اطلاعات سرور شامل IP يا دامنه، نام کاربري SSH و رمز SSH
+
+سپس اين فايل ها را مي سازد:
+
+- `apps/api/.env`
+- `apps/dashboard/.env`
+
+و اگر حالت deploy انتخاب شود، استقرار سرور را هم با `deploy/local-deploy.ps1` انجام مي دهد.
+
 ## Local Development | اجرای محلی
 
 1. Copy `apps/api/.env.example` to `apps/api/.env`
@@ -99,6 +149,11 @@ See:
 Iran Revayat Kon helps communities preserve first-hand public narratives through a structured Persian workflow designed for moderation, archival value, and accessible submission from web and Bale entry points.
 
 ایران روایت‌کن به جامعه کمک می‌کند روایت‌های اول‌شخص و مردمی را با یک جریان کاری ساخت‌یافته، قابل بررسی و مناسب آرشیو ثبت و نگهداری کند؛ هم از وب و هم از ورودی بازوی بله.
+
+## Maintainer | نگه دارنده
+
+- Mehran Kousari
+- 3208552@gmail.com
 
 ## Screenshots | تصاویر پروژه
 

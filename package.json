@@ -2,12 +2,14 @@
   "name": "revayatbot",
   "version": "1.0.0",
   "private": true,
+  "author": "Mehran Kousari <3208552@gmail.com>",
   "description": "Revayatbot monorepo for Bale storytelling platform",
   "workspaces": [
     "apps/api",
     "apps/dashboard"
   ],
   "scripts": {
+    "setup:wizard": "powershell -ExecutionPolicy Bypass -File ./install.ps1",
     "dev:api": "npm --workspace apps/api run start:dev",
     "dev:dashboard": "npm --workspace apps/dashboard run dev",
     "build": "npm run build:api && npm run build:dashboard",
