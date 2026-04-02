@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/jpeg" href="/favicon.jpg?v=20260328-1" />
+    <link rel="apple-touch-icon" href="/favicon.jpg?v=20260328-1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function loadBaleMiniAppBridge() {
+        var script = document.createElement('script');
+        script.src = 'https://tapi.bale.ai/miniapp.js?3';
+        script.async = true;
+        script.onload = function () {
+          window.dispatchEvent(new Event('bale-miniapp-ready'));
+        };
+        script.onerror = function () {
+          window.dispatchEvent(new Event('bale-miniapp-error'));
+        };
+        document.head.appendChild(script);
+      })();
+    </script>
+    <meta name="theme-color" content="#35573f" />
+    <meta name="application-name" content="ایران روایت کن" />
+    <meta
+      name="description"
+      content="ایران روایت کن؛ مینی‌اپ مردمی ثبت روایت با متن، صدا، عکس و ویدئو"
+    />
+    <title>ایران روایت کن</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ایران روایت کن" />
+    <meta property="og:title" content="ایران روایت کن" />
+    <meta
+      property="og:description"
+      content="مینی‌اپ ثبت روایت با متن، صدا، عکس و ویدئو در بله"
+    />
+    <meta property="og:image" content="/miniapp-banner.jpg?v=20260329-3" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ایران روایت کن" />
+    <meta
+      name="twitter:description"
+      content="مینی‌اپ ثبت روایت با متن، صدا، عکس و ویدئو در بله"
+    />
+    <meta name="twitter:image" content="/miniapp-banner.jpg?v=20260329-3" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
